@@ -1,0 +1,18 @@
+# Environment
+.env
+.env.dev
+.env.prod
+
+# OS
+.DS_Store
+
+# Node.js
+node_modules/
+.next/
+
+# Gradle
+.gradle/
+build/
+
+# Java
+*.class
